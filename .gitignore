@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# Next.js build output and static export
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# environment variables (may contain secrets, e.g. INQUIRY_WEBHOOK_URL)
+.env
+.env.*
+!.env.example
+
+# logs and debug output
+*.log
+npm-debug.log*
+
+# local caches, editors and OS files
+.cache/
+.eslintcache
+.vercel/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# local review material and archived artwork (not part of the website)
+review-screenshots/
+archive/
+
+# AI assistant and local tool state
+.claude/
